@@ -4,8 +4,7 @@
 
 ## About Me
 - Data Science and Machine Learning practitioner focused on turning raw data into predictive models, statistical insights, and actionable analytics.
-- Based in **[Your City, e.g., Tangier, Morocco]** — **[add your role, e.g., Data Scientist / ML Engineer / Data Science Student]**.
-- Currently working on **[Project Name or Focus Area, e.g., predictive modeling, NLP, or time-series forecasting]** and exploring **[New Tech / Topic, e.g., deep learning architectures or MLOps pipelines]**.
+- Based in **Tangier, Morocco** — **Data Scientist / ML Engineer**.
 - Focused on clean experimentation, reproducible pipelines, and clear data storytelling.
 
 ## GitHub Stats & Activity
@@ -39,13 +38,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## Cloud & MLOps
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
-</p>
 
 > ## Environments & Version Control
 <p align="center">
